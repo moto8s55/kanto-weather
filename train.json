@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-11-29T06:23:04.134546+09:00",
+  "generated_at": "2026-11-29T11:23:24.083212+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
-  "lines": [
-    {
-      "operator": "TokyoMetro",
-      "railway": "半蔵門線",
-      "text": "5時52分頃、住吉駅でホームドア点検のため、一部の列車に遅れが出ています。"
-    }
-  ]
+  "lines": []
 }
