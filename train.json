@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:54:17.642006+09:00",
+  "generated_at": "2026-11-30T10:02:16.324167+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -8,53 +8,33 @@
   "lines": [
     {
       "operator": "TokyoMetro",
-      "railway": "銀座線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "丸ノ内線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "MarunouchiBranch",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
       "railway": "日比谷線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "東西線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "5時48分頃、東武日光線 南栗橋駅で車両点検のため、ダイヤが乱れています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "千代田線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "8時11分頃、小田急小田原線 代々木上原駅で荷物挟まりのため、ダイヤが乱れています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "有楽町線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "一部の列車に遅れが出ています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "半蔵門線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "5時48分頃、東武日光線 南栗橋駅で車両点検のため、ダイヤが乱れています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "南北線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "7時58分頃、市ケ谷駅でお客様救護のため、一部の列車に遅れが出ています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "副都心線",
-      "text": "ただいまの時間は運行を終了しております。"
+      "text": "一部の列車に遅れが出ています。"
     }
   ]
 }
