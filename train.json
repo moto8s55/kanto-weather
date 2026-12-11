@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:20:12.492173+09:00",
+  "generated_at": "2026-12-12T01:35:11.875889+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -8,23 +8,53 @@
   "lines": [
     {
       "operator": "TokyoMetro",
+      "railway": "銀座線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "丸ノ内線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "MarunouchiBranch",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "日比谷線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
       "railway": "千代田線",
-      "text": "6時50分頃、ＪＲ常磐線各駅停車 亀有駅で人身事故のため、ダイヤが乱れています。 この影響で小田急小田原線との直通運転を中止しています。  只今、東京メトロ線、都営地下鉄線、ＪＲ線、東急線、東武線、京成線、小田急線、京王線、つくばエクスプレス線、北総線に振替輸送を実施しています。"
+      "text": "ただいまの時間は運行を終了しております。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "有楽町線",
-      "text": "9時03分頃、副都心線 渋谷駅でホームドア点検のため、遅れが出ています。"
+      "text": "ただいまの時間は運行を終了しております。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "半蔵門線",
-      "text": "一部の列車に遅れが出ています。"
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "南北線",
+      "text": "ただいまの時間は運行を終了しております。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "副都心線",
-      "text": "9時03分頃、渋谷駅でホームドア点検のため、ダイヤが乱れています。"
+      "text": "ただいまの時間は運行を終了しております。"
     }
   ]
 }
