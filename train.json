@@ -1,25 +1,9 @@
 {
-  "generated_at": "2026-12-12T17:24:46.112883+09:00",
+  "generated_at": "2026-12-13T09:23:51.584962+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
-  "lines": [
-    {
-      "operator": "TokyoMetro",
-      "railway": "銀座線",
-      "text": "一部の列車に遅れが出ています。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "副都心線",
-      "text": "一部の列車に遅れが出ています。"
-    },
-    {
-      "operator": "Toei",
-      "railway": "東京さくらトラム(都電荒川線)",
-      "text": "東京さくらトラム（都電荒川線）は、お客様混雑のため、ダイヤが乱れています。"
-    }
-  ]
+  "lines": []
 }
