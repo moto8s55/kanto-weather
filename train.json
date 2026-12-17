@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:11:43.347048+09:00",
+  "generated_at": "2026-12-17T22:07:58.749318+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -9,7 +9,12 @@
     {
       "operator": "TokyoMetro",
       "railway": "有楽町線",
-      "text": "7時29分頃、東急東横線内で安全確認のため、遅れが出ています。"
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "副都心線",
+      "text": "一部の列車に遅れが出ています。"
     }
   ]
 }
