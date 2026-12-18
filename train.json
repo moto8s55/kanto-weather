@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:49:58.497737+09:00",
+  "generated_at": "2026-12-19T03:27:48.690982+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -9,17 +9,52 @@
     {
       "operator": "TokyoMetro",
       "railway": "銀座線",
-      "text": "16時43分頃、虎ノ門駅でお客様トラブルのため、ダイヤが乱れています。"
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "丸ノ内線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "MarunouchiBranch",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "日比谷線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "千代田線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "有楽町線",
+      "text": "ただいまの時間は運行を終了しております。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "半蔵門線",
+      "text": "ただいまの時間は運行を終了しております。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "南北線",
-      "text": "一部の列車に遅れが出ています。"
+      "text": "ただいまの時間は運行を終了しております。"
     },
     {
-      "operator": "Toei",
-      "railway": "都営浅草線",
-      "text": "浅草線は、京急線内にて発生したお客様混雑のため、押上駅方面行列車のダイヤが乱れています。"
+      "operator": "TokyoMetro",
+      "railway": "副都心線",
+      "text": "ただいまの時間は運行を終了しております。"
     }
   ]
 }
