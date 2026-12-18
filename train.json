@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-18T16:09:51.572127+09:00",
+  "generated_at": "2026-12-18T22:49:58.497737+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
-  "lines": []
+  "lines": [
+    {
+      "operator": "TokyoMetro",
+      "railway": "銀座線",
+      "text": "16時43分頃、虎ノ門駅でお客様トラブルのため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "南北線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "Toei",
+      "railway": "都営浅草線",
+      "text": "浅草線は、京急線内にて発生したお客様混雑のため、押上駅方面行列車のダイヤが乱れています。"
+    }
+  ]
 }
