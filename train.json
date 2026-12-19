@@ -1,9 +1,15 @@
 {
-  "generated_at": "2026-12-19T15:44:54.941668+09:00",
+  "generated_at": "2026-12-19T21:48:59.343405+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
-  "lines": []
+  "lines": [
+    {
+      "operator": "TokyoMetro",
+      "railway": "日比谷線",
+      "text": "17時19分頃、恵比寿駅で安全確認のため、遅れが出ています。"
+    }
+  ]
 }
