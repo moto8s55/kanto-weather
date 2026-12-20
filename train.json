@@ -1,11 +1,26 @@
 {
-  "generated_at": "2026-12-20T08:15:43.760220+09:00",
+  "generated_at": "2026-12-20T10:59:19.524087+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
   "lines": [
+    {
+      "operator": "TokyoMetro",
+      "railway": "丸ノ内線",
+      "text": "10時04分頃、西新宿駅で線路内物品落下のため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "MarunouchiBranch",
+      "text": "10時04分頃、西新宿駅で線路内物品落下のため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "一部の列車に遅れが出ています。"
+    },
     {
       "operator": "TokyoMetro",
       "railway": "千代田線",
