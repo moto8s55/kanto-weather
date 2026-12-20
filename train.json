@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:53:21.951761+09:00",
+  "generated_at": "2026-12-20T22:58:39.502715+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -8,18 +8,13 @@
   "lines": [
     {
       "operator": "TokyoMetro",
-      "railway": "千代田線",
+      "railway": "半蔵門線",
       "text": "一部の列車に遅れが出ています。"
     },
     {
-      "operator": "TokyoMetro",
-      "railway": "有楽町線",
-      "text": "一部の列車に遅れが出ています。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "副都心線",
-      "text": "一部の列車に遅れが出ています。"
+      "operator": "Toei",
+      "railway": "日暮里・舎人ライナー",
+      "text": "日暮里・舎人ライナーは、21時37分頃、舎人公園駅にて発生した安全確認のため、全線で運転を見合わせています。振替輸送を実施しています。"
     }
   ]
 }
