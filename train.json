@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:41:40.675796+09:00",
+  "generated_at": "2026-12-21T09:44:43.179077+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -8,8 +8,53 @@
   "lines": [
     {
       "operator": "TokyoMetro",
+      "railway": "丸ノ内線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "MarunouchiBranch",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "千代田線",
+      "text": "6時51分頃、小田急小田原線 開成駅でお客様救護のため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "有楽町線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
       "railway": "半蔵門線",
       "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "南北線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "副都心線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "Toei",
+      "railway": "都営三田線",
+      "text": "三田線は、高島平駅にて発生した安全確認のため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TWR",
+      "railway": "りんかい線",
+      "text": "遅れが出ています。JR湘南新宿ラインの安全確認およびJR埼京線内での急病人救護の影響です。"
     }
   ]
 }
