@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:38:23.784288+09:00",
+  "generated_at": "2026-12-22T19:47:14.335214+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -8,13 +8,48 @@
   "lines": [
     {
       "operator": "TokyoMetro",
+      "railway": "銀座線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "丸ノ内線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "MarunouchiBranch",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
       "railway": "日比谷線",
-      "text": "東武伊勢崎線内で架線凍結のため、ダイヤが乱れています。"
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "千代田線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "有楽町線",
+      "text": "一部の列車に遅れが出ています。"
     },
     {
       "operator": "TokyoMetro",
       "railway": "半蔵門線",
-      "text": "東武伊勢崎線内で架線凍結のため、ダイヤが乱れています。 この影響で東武スカイツリーラインとの直通運転を中止しています。"
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "副都心線",
+      "text": "一部の列車に遅れが出ています。"
     }
   ]
 }
