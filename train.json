@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:41:29.483246+09:00",
+  "generated_at": "2026-12-24T06:36:19.940321+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -7,59 +7,9 @@
   ],
   "lines": [
     {
-      "operator": "TokyoMetro",
-      "railway": "銀座線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "丸ノ内線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "MarunouchiBranch",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "日比谷線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "東西線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "千代田線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "有楽町線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "半蔵門線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "南北線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
-      "operator": "TokyoMetro",
-      "railway": "副都心線",
-      "text": "ただいまの時間は運行を終了しております。"
-    },
-    {
       "operator": "Toei",
       "railway": "都営浅草線",
-      "text": "浅草線は、京成線内にて発生した脱線事故のため、浅草橋駅～押上駅間で運転を見合わせています。運転本数を大幅に減らしています。目的地まで所要時間がかかる見込みです。京急線方面も大幅に減っています。振替輸送を実施しています。"
+      "text": "浅草線は、京成線内にて発生した脱線事故のため、浅草橋駅～押上駅間で運転を見合わせています。運転本数を大幅に減らしています。振替輸送を実施しています。相互直通運転は実施していません。最新の運行情報にご注意ください。"
     }
   ]
 }
