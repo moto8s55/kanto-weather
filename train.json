@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-24T06:36:19.940321+09:00",
+  "generated_at": "2026-12-24T10:52:24.904776+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
   "lines": [
+    {
+      "operator": "TokyoMetro",
+      "railway": "半蔵門線",
+      "text": "一部の列車に遅れが出ています。"
+    },
     {
       "operator": "Toei",
       "railway": "都営浅草線",
