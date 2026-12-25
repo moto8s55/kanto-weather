@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:51:10.372981+09:00",
+  "generated_at": "2026-12-25T09:55:47.218212+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
@@ -7,9 +7,54 @@
   ],
   "lines": [
     {
+      "operator": "TokyoMetro",
+      "railway": "銀座線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "日比谷線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "東西線",
+      "text": "7時52分頃、ＪＲ中央・総武各駅停車 西船橋～船橋駅間で車両点検のため、ダイヤが乱れています。 この影響で快速運転、ＪＲ中央・総武各駅停車 三鷹方面との直通運転を中止しています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "千代田線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "有楽町線",
+      "text": "8時18分頃、東武東上線 新河岸駅で線路内人立入のため、ダイヤが乱れています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "半蔵門線",
+      "text": "8時18分頃、永田町駅でホームドア点検のため、遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "南北線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
+      "operator": "TokyoMetro",
+      "railway": "副都心線",
+      "text": "一部の列車に遅れが出ています。"
+    },
+    {
       "operator": "Toei",
       "railway": "都営浅草線",
       "text": "浅草線は、京成線内にて発生した脱線のため、浅草橋駅～押上駅間で運転を見合わせています。運転本数を大幅に減らしており、振替輸送を実施しています。相互直通運転は実施していません。"
+    },
+    {
+      "operator": "TWR",
+      "railway": "りんかい線",
+      "text": "遅れがでています。これは、JR線内で発生した荷物挟まりの影響です。"
     }
   ]
 }
