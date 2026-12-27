@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:44:07.409021+09:00",
+  "generated_at": "2026-12-27T23:49:53.013561+09:00",
   "covered": [
     "TokyoMetro",
     "Toei",
     "TWR"
   ],
-  "lines": [
-    {
-      "operator": "TokyoMetro",
-      "railway": "日比谷線",
-      "text": "一部の列車に遅れが出ています。"
-    }
-  ]
+  "lines": []
 }
